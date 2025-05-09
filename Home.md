@@ -26,4 +26,5 @@ Displays the number of times each sensor was accessed (thread-safe atomic counte
 Receiver is a singleton that stores and prints all data written to it.
 
 Frees all memory allocated for the Sensor objects created.
+
 } 
