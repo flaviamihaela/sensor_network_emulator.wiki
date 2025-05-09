@@ -8,9 +8,11 @@ Three different types of sensors are created dynamically via the MakeSensorFacto
 - TempSensor
 - PressureSensor
 - CapacitiveSensor
+
 These inherit from the abstract base class Sensor and each override getValue() to return a randomized value in a different range.
 
 Creates an array of threads.
+
 Each thread:
 - Runs the function run()
 - Gets a reference to a singleton instance of BC (Bus Controller), initialized with the sensors vector
