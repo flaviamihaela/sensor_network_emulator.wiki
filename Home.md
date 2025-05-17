@@ -32,10 +32,21 @@ Welcome to the sensor_network_emulator wiki! This is a more in depth look into w
 
 ### Observer Pattern for Link Access Controller thread notification
 
-- Defines a subscription method to notify multiple objects about any events that happen to the object they are observing
+- Defines a subscription method to notify LAC object about any events that happen to the Link objects they are observing
 
-- When the Link Access Controller becomes free - LAC goes over the threads list and calls the notification method declared in the thread interface
+- When the Link object becomes free - notified LAC goes over the threads list and calls the notification method declared in the thread interface
 
-- Notified thread grabs onto the LAC and passes its sensor data to the Receiver
+- Notified thread grabs onto the idle Link object and passes its sensor data to the Receiver
 
 ## Data Structures and Algorithms
+
+- std::deque - efficient for streaming sensor data with potential front/back access
+- std::unordered_map<std::thread::id, int> - maps threads to IDs efficiently
+
+## Thread Safety
+
+- std::condition_variable - suspends threads until a specific condition is met - bus controller/ link access controller is locked
+- std::mutex - protects shared data from concurrent access
+- std::atomic<int> - lock-free, race-free incrementing from multiple threads
+- thread_local - thread independent instances
+
