@@ -3,14 +3,23 @@ Welcome to the sensor_network_emulator wiki! This is a more in depth look into w
 ## Program peeks:
 
 [main()](https://github.com/flaviamihaela/sensor_network_emulator/wiki/main())
+
 [acquire_sensor_data](https://github.com/flaviamihaela/sensor_network_emulator/wiki/acquire_sensor_data)
+
 [bus_controller](https://github.com/flaviamihaela/sensor_network_emulator/wiki/bus_controller)
+
 [link](https://github.com/flaviamihaela/sensor_network_emulator/wiki/link)
+
 [link_access_controller](https://github.com/flaviamihaela/sensor_network_emulator/wiki/link_access_controller)
+
 [receiver](https://github.com/flaviamihaela/sensor_network_emulator/wiki/receiver)
+
 [run](https://github.com/flaviamihaela/sensor_network_emulator/wiki/run)
+
 [sensor_data](https://github.com/flaviamihaela/sensor_network_emulator/wiki/sensor_data)
+
 [transmit_sensor_data](https://github.com/flaviamihaela/sensor_network_emulator/wiki/transmit_sensor_data)
+
 [utils](https://github.com/flaviamihaela/sensor_network_emulator/wiki/utils)
 
 ## Design patterns used:
