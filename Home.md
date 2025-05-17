@@ -2,7 +2,7 @@ Welcome to the sensor_network_emulator wiki! This is a more in depth look into w
 
 [main()](https://github.com/flaviamihaela/sensor_network_emulator/wiki/main())
 
-Design patterns used:
+### Design patterns used:
 
 Factory Pattern for Sensor Object Creation: Separates sensor construction code from the code that actually uses the sensor
 
