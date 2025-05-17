@@ -1,9 +1,3 @@
-transmitSensorData() Function Summary
-Handles the data transmission phase for a thread by sending collected sensor readings to the Receiver via a communication Link.
-
-✅ Link Acquisition
-Calls LinkAccessController::requestLink() to obtain a reference to an available communication Link.
-
 1. If all links are in use, the calling thread blocks until one becomes free.
 
 2. Logs a message confirming successful link acquisition using the thread’s index and link ID.
