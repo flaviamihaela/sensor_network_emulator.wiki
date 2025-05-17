@@ -1,10 +1,12 @@
-Welcome to the sensor_network_emulator wiki! This is a more in depth look into what the program does:
+Welcome to the sensor_network_emulator wiki! This is a more in depth look into what the program does.
+
+## Program peeks:
 
 [main()](https://github.com/flaviamihaela/sensor_network_emulator/wiki/main())
 
-### Design patterns used:
+## Design patterns used:
 
-Factory Pattern for Sensor Object Creation: Separates sensor construction code from the code that actually uses the sensor
+### Factory Pattern for Sensor Object Creation: Separates sensor construction code from the code that actually uses the sensor
 
 - Interface for creating Sensor objects
 
@@ -16,7 +18,7 @@ Factory Pattern for Sensor Object Creation: Separates sensor construction code f
 
 - To add a new sensor type - create a new creator subclass and override the factory method in it
 
-Singleton Pattern for Bus Controller and Link Access Controller instances
+### Singleton Pattern for Bus Controller and Link Access Controller instances
 
 - Ensures a class has only one instance and provides a global access point to this instance
 
@@ -26,7 +28,7 @@ Singleton Pattern for Bus Controller and Link Access Controller instances
 
 - All following calls to static method to return cached object
 
-Observer Pattern for Link Access Controller
+### Observer Pattern for Link Access Controller
 
 - Defines a subscription method to notify multiple objects about any events that happen to the object they are observing
 
@@ -34,4 +36,4 @@ Observer Pattern for Link Access Controller
 
 - Notified thread grabs onto the LAC and passes its sensor data to the Receiver
 
-
+## Data Structures and Algorithms
